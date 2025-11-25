@@ -30,7 +30,8 @@
 
 Приложение автоматически деплоится на GitHub Pages при пуше в ветку `main` через GitHub Actions.
 
-Ссылка на GitHub Pages: [Открыть приложение](https://alexander-bakshaev.github.io/ra-homeworks-1-1/)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Alexander-Bakshaev/ra-homeworks-1-1)
+
 
 ## 🛠 Технологии
 
