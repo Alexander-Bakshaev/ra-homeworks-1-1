@@ -1,8 +1,17 @@
-# Страница интернет-магазина (функциональный компонент)
+# 🛍️ Карточка товара для интернет-магазина
 
-Этот проект представляет собой карточку товара для интернет-магазина, реализованную как функциональный React-компонент.
+[![Live Demo](https://img.shields.io/badge/demo-🌐%20Live%20Demo-brightgreen)](https://ra-homeworks-1-1-coral.vercel.app/)
+![Vercel Deploy](https://deploy-badge.vercel.app/vercel/ra-homeworks-1-1-git-main-alexander-bakshaev)
 
-## 🚀 Установка и запуск
+Проект представляет собой карточку товара для интернет-магазина, реализованную как функциональный React-компонент.
+
+## 🚀 Быстрый старт
+
+### Развертывание на Vercel
+
+Нажмите кнопку выше, чтобы развернуть проект на Vercel. Это займет меньше минуты!
+
+### Локальная установка
 
 1. Клонируйте репозиторий:
    ```bash
@@ -26,19 +35,12 @@
    npm run preview
    ```
 
-## 🌐 Деплой
+## 🛠️ Технологии
 
-Приложение автоматически деплоится на GitHub Pages при пуше в ветку `main` через GitHub Actions.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Alexander-Bakshaev/ra-homeworks-1-1)
-
-
-## 🛠 Технологии
-
-- React 19
-- Vite
-- CSS Modules
-- GitHub Actions (для CI/CD)
+- ⚛️ React 19
+- ⚡ Vite
+- 🎨 CSS Modules
+- 🚀 Vercel (для хостинга)
 
 ## 📁 Структура проекта
 
@@ -46,7 +48,7 @@
 src/
 ├── components/
 │   └── ShopItemFunc.jsx  # Компонент карточки товара
-├── App.jsx               # Корневой компонент приложения
+├── App.jsx               # Корневой компонент
 ├── App.css               # Стили приложения
 ├── main.jsx              # Точка входа
 └── index.css             # Глобальные стили
@@ -54,8 +56,8 @@ src/
 
 ## 📝 Описание задания
 
-Реализовать компонент карточки товара в виде функционального компонента React с использованием пропсов.
+Реализация компонента карточки товара в виде функционального React-компонента с использованием пропсов.
 
 ## 📄 Лицензия
 
-MIT
+MIT © [Александр Бакшаев](https://github.com/Alexander-Bakshaev)
